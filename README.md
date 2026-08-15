@@ -8,4 +8,3 @@
 g++ -std=c++11 main.cpp rule.cpp player.cpp gameManager.cpp card.cpp bot.cpp -o a
 ./a
 ```
-```
